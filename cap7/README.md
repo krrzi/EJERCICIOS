@@ -1,0 +1,17 @@
+# Capítulo 7 - Operaciones Morfológicas con OpenCV
+
+Este programa permite aplicar operaciones morfológicas básicas a una imagen binarizada, incluyendo erosión, dilatación, apertura y cierre, utilizando OpenCV y Streamlit.
+
+Antes de ejecutar, asegúrate de tener Python 3.8 o superior.  
+Crea y activa un entorno virtual, luego instala las dependencias con:
+
+En Windows:
+pip install -r requirements.txt
+
+En macOS o Linux:
+pip3 install -r requirements.txt
+
+Para ejecutar la aplicación, usa:
+streamlit run app.py
+
+La aplicación se abrirá automáticamente en el navegador (normalmente en http://localhost:8501).
